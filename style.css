@@ -1,0 +1,12 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: linear-gradient(135deg, #74b9ff, #0984e3); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+.container { text-align: center; color: white; }
+h1 { font-size: 2.5em; margin-bottom: 20px; }
+.weather-card { background: rgba(255,255,255,0.2); backdrop-filter: blur(10px); padding: 40px; border-radius: 20px; box-shadow: 0 8px 32px rgba(0,0,0,0.1); }
+h2 { font-size: 1.8em; margin-bottom: 10px; }
+.weather-icon { width: 120px; height: 120px; margin: 20px 0; }
+.temp { font-size: 3em; font-weight: bold; margin: 10px 0; }
+.description { font-size: 1.5em; margin-bottom: 20px; }
+.details { font-size: 1.1em; opacity: 0.9; }
+.date { margin-top: 20px; font-size: 1.2em; }
+@media (max-width: 600px) { .weather-card { padding: 30px 20px; } .temp { font-size: 2.5em; } }
